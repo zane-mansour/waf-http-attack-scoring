@@ -1,0 +1,89 @@
+{
+  "dataset": {
+    "name": "SecureAI-SE/http-attack-requests (CC-BY-4.0)",
+    "splits": {
+      "train": 4900,
+      "validation": 700,
+      "test": 1400
+    },
+    "normal_request_total": 1000,
+    "attack_request_total": 6000
+  },
+  "proposed_char_logistic": {
+    "features": 44059,
+    "primary_target_fpr": 0.005,
+    "primary_test": {
+      "threshold": 0.1912818498195333,
+      "precision": 0.9983179142136249,
+      "recall": 0.9924749163879598,
+      "fpr": 0.00980392156862745,
+      "tp": 1187,
+      "fp": 2,
+      "fn": 9,
+      "tn": 202,
+      "roc_auc": 0.9987417207685749,
+      "average_precision": 0.999793808298503
+    },
+    "test_at_validation_fpr": {
+      "0.0010": {
+        "threshold": 0.19485861428061688,
+        "precision": 0.9991582491582491,
+        "recall": 0.9924749163879598,
+        "fpr": 0.004901960784313725,
+        "tp": 1187,
+        "fp": 1,
+        "fn": 9,
+        "tn": 203,
+        "roc_auc": 0.9987417207685749,
+        "average_precision": 0.999793808298503
+      },
+      "0.0050": {
+        "threshold": 0.1912818498195333,
+        "precision": 0.9983179142136249,
+        "recall": 0.9924749163879598,
+        "fpr": 0.00980392156862745,
+        "tp": 1187,
+        "fp": 2,
+        "fn": 9,
+        "tn": 202,
+        "roc_auc": 0.9987417207685749,
+        "average_precision": 0.999793808298503
+      },
+      "0.0100": {
+        "threshold": 0.18406456875809346,
+        "precision": 0.9983179142136249,
+        "recall": 0.9924749163879598,
+        "fpr": 0.00980392156862745,
+        "tp": 1187,
+        "fp": 2,
+        "fn": 9,
+        "tn": 202,
+        "roc_auc": 0.9987417207685749,
+        "average_precision": 0.999793808298503
+      }
+    },
+    "latency_ms_cpu": {
+      "p50_ms": 2.28145,
+      "p95_ms": 4.053059999999999,
+      "p99_ms": 5.8539749999999975,
+      "max_ms": 36.2523,
+      "n": 1400
+    }
+  },
+  "baseline_word_logistic": {
+    "features": 5831,
+    "primary_target_fpr": 0.005,
+    "primary_test": {
+      "threshold": 0.16468881893490048,
+      "precision": 0.9966101694915255,
+      "recall": 0.9832775919732442,
+      "fpr": 0.0196078431372549,
+      "tp": 1176,
+      "fp": 4,
+      "fn": 20,
+      "tn": 200,
+      "roc_auc": 0.9912227851006623,
+      "average_precision": 0.9986495012862435
+    }
+  }
+}
